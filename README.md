@@ -6,60 +6,39 @@ AI/ML Engineer & Full-Stack Developer | Backend, Scalability & System Design Spe
 
 ## 💫 Profile
 
-* **Full-Stack & AIML Engineer:** Building scalable MERN apps and intelligent systems using LangChain, LangGraph, and RAG.
-* **Problem Solver:** Strong in DSA and System Design, focused on writing modular and efficient code using SOLID principles.
-* **Data-Driven Innovator:** Implementing predictive ML models and intelligent workflows with expertise in data analytics.
-
----
-
-## 🛠️ Currently Building
-
-### **Presento Treasure (Startup Product)**
-**Role: Lead Full-Stack Developer**
-
-Key Responsibilities:
-* Developing modular, flexible APIs for evolving features.
-* Implementing secure Role-Based Access Control (RBAC).
-* Optimizing database schemas for performance.
-* *In Progress:* Secure Payment Gateway Integration.
+- **Full-Stack & AIML Engineer:** Building scalable MERN apps and intelligent systems using LangChain, LangGraph, and RAG.
+- **Problem Solver:** Strong in DSA and System Design, focused on writing modular and efficient code using SOLID principles.
+- **Data-Driven Innovator:** Implementing predictive ML models and intelligent workflows with expertise in data analytics.
 
 ---
 
 ## 🚀 Key Projects
 
-* **Network Engine:** Engineered a high-performance multithreaded network inspection engine for parallel packet processing.
-* **Scalable Apps:** Built & deployed multiple full-stack applications using MERN, Prisma, MySQL, and modern CI/CD.
+- **Network Engine:** Engineered a high-performance multithreaded network inspection engine for parallel packet processing.
+- **Scalable Apps:** Built & deployed multiple full-stack applications using MERN, Prisma, MySQL, and modern CI/CD.
 
 ---
 
 ## ⚙️ Skills & Technologies
 
-### 🌐 **Frontend & UI**
-* React, JavaScript, HTML5, CSS3, Tailwind CSS, Framer Motion, Vite
+<div align="center">
 
-### 🗄️ **Backend, DB & Auth**
-* Node.js, Express.js, FastAPI, Prisma, MySQL (Aiven), MongoDB, Firebase, ChromaDB
-* JWT, Nodemailer, Cloudinary
+![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![Deep Learning](https://img.shields.io/badge/Deep_Learning-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white) ![LangChain](https://img.shields.io/badge/langchain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white) ![LangGraph](https://img.shields.io/badge/LangGraph-000000?style=for-the-badge&logo=graph&logoColor=white) ![HuggingFace](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black) ![RAG](https://img.shields.io/badge/RAG-0078D7?style=for-the-badge) ![Agentic AI](https://img.shields.io/badge/Agentic_AI-D83B01?style=for-the-badge) ![ChromaDB](https://img.shields.io/badge/ChromaDB-0052CC?style=for-the-badge&logo=google-cloud&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![XGBoost](https://img.shields.io/badge/XGBoost-2C5E3B?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=Tableau&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Next JS](https://img.shields.io/badge/Next.js-111111?style=for-the-badge&logo=next.js&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-3982CE?style=for-the-badge&logo=Prisma&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Computer Networks](https://img.shields.io/badge/Computer_Networks-00599C?style=for-the-badge&logo=cisco&logoColor=white) ![System Design](https://img.shields.io/badge/System_Design-107C10?style=for-the-badge) ![SOLID](https://img.shields.io/badge/SOLID-00188F?style=for-the-badge) ![OOP](https://img.shields.io/badge/OOP-A80000?style=for-the-badge) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23181717.svg?style=for-the-badge&logo=github&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=Streamlit&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)
 
-### 🤖 **AI & Data Science**
-* LangChain, LangGraph, LLMs, RAG, Agentic AI, Pandas, NumPy, Tableau
-
-### 🛠️ **Tools & Core Concepts**
-* Docker, Git & GitHub, Vercel, Streamlit, Jupyter Notebook
-* Python, DSA, System Design, OOP, SOLID, ETL Pipelines
+</div>
 
 ---
 
 ## 🤝 Let's Collaborate
 
 I am open to:
-* **Full-Stack & AI:** Building smart applications, AI features, and automated workflows.
-* **Backend & Product:** Designing solid architectures, scalable features, and product backends.
-* **Problem Solving & Data:** Fixing performance bottlenecks, data workflows, and complex coding challenges.
+- **Full-Stack & AI:** Building smart applications, AI features, and automated workflows.
+- **Backend & Product:** Designing solid architectures, scalable features, and product backends.
+- **Problem Solving & Data:** Fixing performance bottlenecks, data workflows, and complex coding challenges.
 
 ## 📫 Connect With Me
 
-* <a href="mailto:adnan.rizvi2004@gmail.com"><img src="https://img.shields.io/badge/Email-red?style=flat&logo=gmail&logoColor=white" alt="Email" /></a>
+- <a href="mailto:adnan.rizvi2004@gmail.com"><img src="https://img.shields.io/badge/Email-red?style=flat&logo=gmail&logoColor=white" alt="Email" /></a>
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/adnan-rizvi-o1)
 
 
@@ -78,12 +57,6 @@ I am open to:
 
 <div align="center">
   <img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation" />
-</div>
-
-<div align="center">
-
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Next JS](https://img.shields.io/badge/Next.js-111111?style=for-the-badge&logo=next.js&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![Framer Motion](https://img.shields.io/badge/Framer_Motion-0055FF?style=for-the-badge&logo=framer&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi&logoColor=white) ![Nodemon](https://img.shields.io/badge/NODEMON-%23323330.svg?style=for-the-badge&logo=nodemon&logoColor=%BBDEAD) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-025E8C?style=for-the-badge&logo=postgresql&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-3982CE?style=for-the-badge&logo=Prisma&logoColor=white) ![ChromaDB](https://img.shields.io/badge/ChromaDB-0052CC?style=for-the-badge&logo=google-cloud&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![XGBoost](https://img.shields.io/badge/XGBoost-2C5E3B?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=Tableau&logoColor=white) ![Microsoft Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=Streamlit&logoColor=white) ![LangChain](https://img.shields.io/badge/langchain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white) ![LangGraph](https://img.shields.io/badge/LangGraph-000000?style=for-the-badge&logo=graph&logoColor=white) ![HuggingFace](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black) ![LLMs](https://img.shields.io/badge/LLMs-5C2D91?style=for-the-badge) ![RAG](https://img.shields.io/badge/RAG-0078D7?style=for-the-badge) ![Agentic AI](https://img.shields.io/badge/Agentic_AI-D83B01?style=for-the-badge) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![ETL Pipelines](https://img.shields.io/badge/ETL_Pipelines-7B1FA2?style=for-the-badge) ![System Design](https://img.shields.io/badge/System_Design-107C10?style=for-the-badge) ![SOLID](https://img.shields.io/badge/SOLID-00188F?style=for-the-badge) ![OOP](https://img.shields.io/badge/OOP-A80000?style=for-the-badge) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23181717.svg?style=for-the-badge&logo=github&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-FB015B?style=for-the-badge&logo=JSON%20web%20tokens&logoColor=white) ![Nodemailer](https://img.shields.io/badge/Nodemailer-22B573?style=for-the-badge)
-
 </div>
 
 
