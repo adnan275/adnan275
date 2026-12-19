@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 245" role="img" aria-labelledby="title desc">
+  <title id="title">Adnan Rizvi Profile</title>
+  <desc id="desc">AI/ML Engineer and Full-Stack Developer specializing in backend scalability, RAG pipelines, and system design.</desc>
+  <defs>
+    <linearGradient id="aboutPaper" x2="1" y2="1">
+      <stop offset="0" stop-color="#0E1312"/>
+      <stop offset="1" stop-color="#141F1C"/>
+    </linearGradient>
+    <linearGradient id="silverPanel" x2="1" y2="1">
+      <stop offset="0" stop-color="#131B19"/>
+      <stop offset="1" stop-color="#1A2924"/>
+    </linearGradient>
+    <filter id="softShadow" x="-10%" y="-20%" width="120%" height="140%">
+      <feDropShadow dx="0" dy="5" stdDeviation="7" flood-color="#040807" flood-opacity=".35"/>
+    </filter>
+  </defs>
+
+  <rect width="1100" height="245" rx="18" fill="url(#aboutPaper)" filter="url(#softShadow)"/>
+  <rect width="8" height="245" rx="4" fill="#10B981"/>
+
+  <text x="42" y="42" fill="#34D399" font-family="Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="3">BACKEND · SCALABILITY · SYSTEM DESIGN</text>
+  <text x="40" y="103" fill="#F4FAF8" font-family="Georgia, serif" font-size="40" font-weight="700">Designing systems built</text>
+  <text x="40" y="150" fill="#F4FAF8" font-family="Georgia, serif" font-size="40" font-weight="700">for scale &amp; intelligence.</text>
+
+  <rect x="42" y="174" width="0" height="4" rx="2" fill="#2DD4BF">
+    <animate attributeName="width" values="0;455;455"
+      keyTimes="0;.45;1" dur="6s" repeatCount="indefinite"/>
+  </rect>
+
+  <text x="42" y="215" fill="#B5C4BF" font-family="Arial, sans-serif" font-size="17">DSA · SOLID principles · predictive ML &amp; data analytics</text>
+
+  <rect x="690" y="24" width="375" height="197" rx="16" fill="url(#silverPanel)" filter="url(#softShadow)"/>
+  <text x="720" y="58" fill="#34D399" font-family="Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="3">CORE FOCUS</text>
+  <g fill="#E6F2EE" font-family="Arial, sans-serif" font-size="20">
+    <text x="720" y="101">LangChain, LangGraph &amp; RAG</text>
+    <text x="720" y="144">MERN &amp; Prisma backends</text>
+    <text x="720" y="187">Multithreaded engines</text>
+  </g>
+  <g fill="#2DD4BF">
+    <circle cx="1031" cy="94" r="5"/>
+    <circle cx="1031" cy="137" r="5"/>
+    <circle cx="1031" cy="180" r="5"/>
+  </g>
+</svg>
