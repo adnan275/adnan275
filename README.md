@@ -9,8 +9,8 @@
 <p align="center">
   <img src="./assets/typing-gradient.svg#gh-light-mode-only" alt="Building systems that learn" width="68%" height="52" />
   <img src="./assets/typing-gradient-dark.svg#gh-dark-mode-only" alt="Building systems that learn" width="68%" height="52" />
-  <a href="https://github.com/adnan275?tab=repositories">
-    <img src="./assets/button-view-github-square.svg" alt="View repositories" height="36" />
+  <a href="https://portfolio-two-vert-70.vercel.app/">
+    <img src="./assets/button-view-portfolio-square.svg" alt="View portfolio" height="36" />
   </a>
 </p>
 
@@ -112,6 +112,7 @@ I love connecting with different people, so if you’d like to say hi, I’d lov
 
 <a href="mailto:adnan.rizvi2004@gmail.com"><img src="./assets/button-email-square.svg" alt="Email" /></a>
 <a href="https://linkedin.com/in/adnan-rizvi-o1"><img src="./assets/button-linkedin-square.svg" alt="LinkedIn" /></a>
+<a href="https://portfolio-two-vert-70.vercel.app/"><img src="./assets/button-portfolio-square.svg" alt="Portfolio" /></a>
 <a href="https://github.com/adnan275"><img src="./assets/button-github-square.svg" alt="GitHub" /></a>
 
 <img src="./assets/footer.svg#gh-light-mode-only" alt="Adnan — crafted with logic" width="100%" /><img src="./assets/footer-dark.svg#gh-dark-mode-only" alt="Adnan — crafted with logic" width="100%" />
