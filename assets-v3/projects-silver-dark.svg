@@ -2,29 +2,29 @@
   <title id="title">AI and RAG, Deep Learning, Agentic AI, and Systems</title>
   <defs>
     <linearGradient id="projectPaper" x2="1" y2="1">
-      <stop offset="0" stop-color="#0E1312"/>
-      <stop offset="1" stop-color="#14221E"/>
+      <stop offset="0" stop-color="#111115"/>
+      <stop offset="1" stop-color="#1E161A"/>
     </linearGradient>
     <filter id="softShadow" x="-10%" y="-30%" width="120%" height="160%">
-      <feDropShadow dx="0" dy="3" stdDeviation="5" flood-color="#040807" flood-opacity=".35"/>
+      <feDropShadow dx="0" dy="3" stdDeviation="5" flood-color="#050507" flood-opacity=".28"/>
     </filter>
   </defs>
 
   <rect width="1100" height="68" rx="14" fill="url(#projectPaper)" filter="url(#softShadow)"/>
 
-  <g fill="#D1E7DF" font-family="Arial, sans-serif" font-size="16" font-weight="700" letter-spacing="2">
+  <g fill="#E5E5EA" font-family="Arial, sans-serif" font-size="16" font-weight="700" letter-spacing="2">
     <text x="85" y="40">AI &amp; RAG</text>
     <text x="315" y="40">DEEP LEARNING</text>
     <text x="615" y="40">AGENTIC AI</text>
     <text x="875" y="40">SYSTEMS</text>
   </g>
 
-  <circle cx="54" cy="34" r="5" fill="#10B981"/>
-  <circle cx="1060" cy="34" r="5" fill="#2DD4BF"/>
+  <circle cx="54" cy="34" r="5" fill="#52525E"/>
+  <circle cx="1060" cy="34" r="5" fill="#E63946"/>
 
-  <rect x="75" y="53" width="115" height="4" rx="2" fill="#10B981">
+  <rect x="75" y="53" width="115" height="4" rx="2" fill="#E63946">
     <animate attributeName="x" values="75;305;605;865;75" dur="10s" repeatCount="indefinite"/>
     <animate attributeName="width" values="110;165;135;110;110" dur="10s" repeatCount="indefinite"/>
-    <animate attributeName="fill" values="#10B981;#2DD4BF;#10B981;#2DD4BF;#10B981" dur="10s" repeatCount="indefinite"/>
+    <animate attributeName="fill" values="#E63946;#FF4D5A;#E63946;#FF4D5A;#E63946" dur="10s" repeatCount="indefinite"/>
   </rect>
 </svg>
