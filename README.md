@@ -5,8 +5,8 @@
 <p align="center">
   <img src="./assets-v3/typing-gradient.svg#gh-light-mode-only" alt="Building systems that learn" width="68%" height="52" />
   <img src="./assets-v3/typing-gradient-dark.svg#gh-dark-mode-only" alt="Building systems that learn" width="68%" height="52" />
-  <a href="https://portfolio-two-vert-70.vercel.app/">
-    <img src="./assets-v3/btn-view-portfolio-square.svg" alt="View portfolio" height="36" />
+  <a href="https://github.com/adnan275?tab=repositories">
+    <img src="./assets-v3/btn-view-github-square.svg" alt="View repositories" height="36" />
   </a>
 </p>
 
@@ -108,7 +108,6 @@ Open to building AI systems, scalable backends, and solving hard engineering pro
 
 <a href="mailto:adnan.rizvi2004@gmail.com"><img src="./assets-v3/btn-email-square.svg" alt="Email" /></a>
 <a href="https://linkedin.com/in/adnan-rizvi-o1"><img src="./assets-v3/btn-linkedin-square.svg" alt="LinkedIn" /></a>
-<a href="https://portfolio-two-vert-70.vercel.app/"><img src="./assets-v3/btn-portfolio-square.svg" alt="Portfolio" /></a>
 <a href="https://github.com/adnan275"><img src="./assets-v3/btn-github-square.svg" alt="GitHub" /></a>
 
 <p align="center">
