@@ -1,7 +1,3 @@
-<p>
-  <img align="right" src="https://komarev.com/ghpvc/?username=adnan275&label=visitors&color=C81E32&style=flat-square" alt="Profile visitors" />
-</p>
-
 <div align="center">
 
 <img src="./assets-red/hero-balanced.svg#gh-light-mode-only" alt="Hi, I’m Adnan — AI/ML Engineer, Full-Stack Developer, Systems" width="100%" /><img src="./assets-red/hero-balanced-dark.svg#gh-dark-mode-only" alt="Hi, I’m Adnan — AI/ML Engineer, Full-Stack Developer, Systems" width="100%" />
@@ -114,6 +110,10 @@ I love connecting with different people, so if you’d like to say hi, I’d lov
 <a href="https://linkedin.com/in/adnan-rizvi-o1"><img src="./assets-red/btn-linkedin-square.svg" alt="LinkedIn" /></a>
 <a href="https://portfolio-two-vert-70.vercel.app/"><img src="./assets-red/btn-portfolio-square.svg" alt="Portfolio" /></a>
 <a href="https://github.com/adnan275"><img src="./assets-red/btn-github-square.svg" alt="GitHub" /></a>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=adnan275&label=visitors&color=C81E32&style=flat-square" alt="Profile visitors" />
+</p>
 
 <img src="./assets-red/footer.svg#gh-light-mode-only" alt="Adnan — crafted with logic" width="100%" /><img src="./assets-red/footer-dark.svg#gh-dark-mode-only" alt="Adnan — crafted with logic" width="100%" />
 
