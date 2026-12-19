@@ -81,9 +81,9 @@
 
 | AI &amp; ML | Full-Stack &amp; Data | Systems &amp; Tools |
 | :---: | :---: | :---: |
-| <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,fastapi,streamlit&perline=3" alt="Python, PyTorch, TensorFlow, Scikit-Learn, FastAPI, Streamlit" width="165" /> | <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,vite,nodejs,express,prisma,mongodb,mysql,redis&perline=5" alt="HTML5, CSS3, JavaScript, TypeScript, React, Next.js, Tailwind CSS, Vite, Node.js, Express, Prisma, MongoDB, MySQL, Redis" width="260" /> | <img src="https://skillicons.dev/icons?i=aws,docker,git,github,vercel,vscode&perline=3" alt="AWS, Docker, Git, GitHub, Vercel, VS Code" width="165" /> |
+| <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,fastapi,streamlit&perline=3" alt="Python, PyTorch, TensorFlow, Scikit-Learn, FastAPI, Streamlit" width="165" /> | <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,vite,nodejs,express,prisma,mongodb,mysql,redis&perline=5" alt="HTML5, CSS3, JavaScript, TypeScript, React, Next.js, Tailwind CSS, Vite, Node.js, Express, Prisma, MongoDB, MySQL, Redis" width="260" /> | <img src="https://skillicons.dev/icons?i=aws,docker,githubactions,git,github,vercel&perline=3" alt="AWS, Docker, GitHub Actions, Git, GitHub, Vercel" width="165" /> |
 
-<p align="center"><sub>LANGCHAIN · LANGGRAPH · GROQ LPU · HUGGINGFACE · RAG · AGENTIC AI · CHROMADB · NUMPY · PANDAS · XGBOOST · TABLEAU · VERILOG HDL · RISC-V · TCP/IP · WIRESHARK · SYSTEM DESIGN · SOLID · OOP</sub></p>
+<p align="center"><sub>DEEP LEARNING · LANGCHAIN · LANGGRAPH · GROQ LPU ENGINE · HUGGINGFACE · RAG · AGENTIC AI · CHROMADB · NUMPY · PANDAS · XGBOOST · TABLEAU · CI/CD · SECURITY · VERILOG HDL · GTKWAVE · RISC-V · TPU &amp; SYSTOLIC ARRAYS · CACHE HIERARCHY &amp; MESI · TCP/IP · WIRESHARK · COMPUTER NETWORKS · SYSTEM DESIGN · SOLID · OOP</sub></p>
 
 <img src="./assets-v3/divider-silver.svg#gh-light-mode-only" alt="" width="100%" /><img src="./assets-v3/divider-silver-dark.svg#gh-dark-mode-only" alt="" width="100%" />
 
