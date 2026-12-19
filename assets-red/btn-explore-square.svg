@@ -10,6 +10,5 @@
     </filter>
   </defs>
   <rect x="3" y="2" width="234" height="36" fill="url(#shine)" stroke="#C81E32" filter="url(#lift)"/>
-  <path d="M11 7H229" stroke="#E63946" stroke-width="1.5" stroke-linecap="round" opacity=".85"/>
   <text x="120" y="25" text-anchor="middle" fill="#F5F5F7" font-family="Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="1">EXPLORE ALL REPOSITORIES</text>
 </svg>

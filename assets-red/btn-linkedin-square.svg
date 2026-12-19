@@ -10,6 +10,5 @@
     </filter>
   </defs>
   <rect x="3" y="2" width="119" height="28" fill="url(#shine)" stroke="#C81E32" filter="url(#lift)"/>
-  <path d="M11 7H114" stroke="#E63946" stroke-width="1.5" stroke-linecap="round" opacity=".85"/>
   <text x="62" y="21" text-anchor="middle" fill="#F5F5F7" font-family="Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="1">LINKEDIN</text>
 </svg>
