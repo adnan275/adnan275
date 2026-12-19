@@ -3,40 +3,40 @@
   <desc id="desc">AI/ML Engineer and Full-Stack Developer specializing in backend scalability, RAG pipelines, and system design.</desc>
   <defs>
     <linearGradient id="aboutPaper" x2="1" y2="1">
-      <stop offset="0" stop-color="#FCFCFD"/>
-      <stop offset="1" stop-color="#E9EBEF"/>
+      <stop offset="0" stop-color="#FCFBFC"/>
+      <stop offset="1" stop-color="#ECEAED"/>
     </linearGradient>
     <linearGradient id="silverPanel" x2="1" y2="1">
-      <stop offset="0" stop-color="#F9FAFC"/>
-      <stop offset="1" stop-color="#E0E4EC"/>
+      <stop offset="0" stop-color="#F7F5F6"/>
+      <stop offset="1" stop-color="#E5E2E6"/>
     </linearGradient>
     <filter id="softShadow" x="-10%" y="-20%" width="120%" height="140%">
-      <feDropShadow dx="0" dy="5" stdDeviation="7" flood-color="#5B6370" flood-opacity=".13"/>
+      <feDropShadow dx="0" dy="5" stdDeviation="7" flood-color="#141418" flood-opacity=".14"/>
     </filter>
   </defs>
 
   <rect width="1100" height="245" rx="18" fill="url(#aboutPaper)" filter="url(#softShadow)"/>
-  <rect width="8" height="245" rx="4" fill="#9BA6B5"/>
+  <rect width="8" height="245" rx="4" fill="#141418"/>
 
-  <text x="42" y="42" fill="#5B7FA6" font-family="Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="3">AI/ML · FULL-STACK · SYSTEM DESIGN</text>
-  <text x="40" y="103" fill="#2E3540" font-family="Georgia, serif" font-size="43" font-weight="700">I turn complex logic</text>
-  <text x="40" y="153" fill="#2E3540" font-family="Georgia, serif" font-size="43" font-weight="700">into scalable systems.</text>
+  <text x="42" y="42" fill="#C81E32" font-family="Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="3">AI/ML · FULL-STACK · SYSTEM DESIGN</text>
+  <text x="40" y="103" fill="#141418" font-family="Georgia, serif" font-size="43" font-weight="700">I turn complex logic</text>
+  <text x="40" y="153" fill="#141418" font-family="Georgia, serif" font-size="43" font-weight="700">into scalable systems.</text>
 
-  <rect x="42" y="174" width="0" height="4" rx="2" fill="#5B7FA6">
+  <rect x="42" y="174" width="0" height="4" rx="2" fill="#C81E32">
     <animate attributeName="width" values="0;455;455"
       keyTimes="0;.45;1" dur="6s" repeatCount="indefinite"/>
   </rect>
 
-  <text x="42" y="215" fill="#59626E" font-family="Arial, sans-serif" font-size="17">Modular architecture · SOLID principles · data-driven workflows</text>
+  <text x="42" y="215" fill="#4A4A52" font-family="Arial, sans-serif" font-size="17">Modular architecture · SOLID principles · data-driven workflows</text>
 
   <rect x="690" y="24" width="375" height="197" rx="16" fill="url(#silverPanel)" filter="url(#softShadow)"/>
-  <text x="720" y="58" fill="#5D748E" font-family="Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="3">WHAT I BUILD</text>
-  <g fill="#2E3540" font-family="Arial, sans-serif" font-size="20">
+  <text x="720" y="58" fill="#B81D2F" font-family="Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="3">WHAT I BUILD</text>
+  <g fill="#141418" font-family="Arial, sans-serif" font-size="20">
     <text x="720" y="101">Agentic AI &amp; RAG pipelines</text>
     <text x="720" y="144">Scalable full-stack apps</text>
     <text x="720" y="187">High-performance engines</text>
   </g>
-  <g fill="#9BA6B5">
+  <g fill="#C81E32">
     <circle cx="1031" cy="94" r="5"/>
     <circle cx="1031" cy="137" r="5"/>
     <circle cx="1031" cy="180" r="5"/>

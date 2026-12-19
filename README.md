@@ -1,5 +1,5 @@
 <p>
-  <img align="right" src="https://komarev.com/ghpvc/?username=adnan275&label=visitors&color=5B7FA6&style=flat-square" alt="Profile visitors" />
+  <img align="right" src="https://komarev.com/ghpvc/?username=adnan275&label=visitors&color=C81E32&style=flat-square" alt="Profile visitors" />
 </p>
 
 <div align="center">
@@ -100,8 +100,8 @@
 ## GitHub activity
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=adnan275&theme=default&title_color=5D748E&text_color=2E3540&bg_color=FCFCFD&border_color=DCE1EA&icon_color=5B7FA6&chart_color=5B7FA6" alt="GitHub stats" width="42%" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=adnan275&theme=default&title_color=5D748E&text_color=2E3540&bg_color=FCFCFD&border_color=DCE1EA&icon_color=5B7FA6&chart_color=5B7FA6" alt="Top languages by commit" width="42%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=adnan275&theme=default&title_color=FF4D5A&text_color=F5F5F7&bg_color=111115&border_color=3A1820&icon_color=E63946&chart_color=E63946" alt="GitHub stats" width="42%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=adnan275&theme=default&title_color=FF4D5A&text_color=F5F5F7&bg_color=111115&border_color=3A1820&icon_color=E63946&chart_color=E63946" alt="Top languages by commit" width="42%" />
 </p>
 
 <div align="center">
