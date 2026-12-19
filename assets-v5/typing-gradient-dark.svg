@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="680" height="52" viewBox="0 0 680 52" role="img" aria-label="Building systems that learn; Turning logic into reality; Scalable architectures and clean code">
   <defs>
     <linearGradient id="words" x2="1">
-      <stop offset="0" stop-color="#E0B46B"/>
-      <stop offset=".55" stop-color="#F5F3EE"/>
-      <stop offset="1" stop-color="#E0B46B"/>
+      <stop offset="0" stop-color="#9CA3AF"/>
+      <stop offset=".55" stop-color="#F9FAFB"/>
+      <stop offset="1" stop-color="#9CA3AF"/>
     </linearGradient>
   </defs>
   <g fill="url(#words)" font-family="Arial, sans-serif" font-size="29" font-weight="700" text-anchor="middle">

@@ -1,34 +1,34 @@
 <div align="center">
 
-<img src="./assets-v4/hero-balanced.svg#gh-light-mode-only" alt="Hey, I’m Adnan — AI/ML Engineer, Full-Stack Developer, Systems" width="100%" /><img src="./assets-v4/hero-balanced-dark.svg#gh-dark-mode-only" alt="Hey, I’m Adnan — AI/ML Engineer, Full-Stack Developer, Systems" width="100%" />
+<img src="./assets-v5/hero-balanced.svg#gh-light-mode-only" alt="Hey, I’m Adnan — AI/ML Engineer, Full-Stack Developer, Systems" width="100%" /><img src="./assets-v5/hero-balanced-dark.svg#gh-dark-mode-only" alt="Hey, I’m Adnan — AI/ML Engineer, Full-Stack Developer, Systems" width="100%" />
 
 <p align="center">
-  <img src="./assets-v4/typing-gradient.svg#gh-light-mode-only" alt="Building systems that learn" width="68%" height="52" />
-  <img src="./assets-v4/typing-gradient-dark.svg#gh-dark-mode-only" alt="Building systems that learn" width="68%" height="52" />
+  <img src="./assets-v5/typing-gradient.svg#gh-light-mode-only" alt="Building systems that learn" width="68%" height="52" />
+  <img src="./assets-v5/typing-gradient-dark.svg#gh-dark-mode-only" alt="Building systems that learn" width="68%" height="52" />
   <a href="https://portfolio-two-vert-70.vercel.app/">
-    <img src="./assets-v4/btn-view-portfolio-square.svg" alt="View portfolio" height="36" />
+    <img src="./assets-v5/btn-view-portfolio-square.svg" alt="View portfolio" height="36" />
   </a>
 </p>
 
-<a href="#profile"><img src="./assets-v4/nav-profile-compact.svg" alt="Profile" /></a>
-<a href="#featured-work"><img src="./assets-v4/nav-work-compact.svg" alt="Work" /></a>
-<a href="#tech-stack"><img src="./assets-v4/nav-stack-compact.svg" alt="Stack" /></a>
-<a href="#lets-collaborate"><img src="./assets-v4/nav-collaborate-compact.svg" alt="Collaborate" /></a>
-<a href="#reach-out"><img src="./assets-v4/nav-contact-compact.svg" alt="Contact" /></a>
+<a href="#profile"><img src="./assets-v5/nav-profile-compact.svg" alt="Profile" /></a>
+<a href="#featured-work"><img src="./assets-v5/nav-work-compact.svg" alt="Work" /></a>
+<a href="#tech-stack"><img src="./assets-v5/nav-stack-compact.svg" alt="Stack" /></a>
+<a href="#lets-collaborate"><img src="./assets-v5/nav-collaborate-compact.svg" alt="Collaborate" /></a>
+<a href="#reach-out"><img src="./assets-v5/nav-contact-compact.svg" alt="Contact" /></a>
 
 </div>
 
 ## Profile
 
-<img src="./assets-v4/about-silver.svg#gh-light-mode-only" alt="Adnan Rizvi — Backend, Scalability, and System Design" width="100%" /><img src="./assets-v4/about-silver-dark.svg#gh-dark-mode-only" alt="Adnan Rizvi — Backend, Scalability, and System Design" width="100%" />
+<img src="./assets-v5/about-silver.svg#gh-light-mode-only" alt="Adnan Rizvi — Backend, Scalability, and System Design" width="100%" /><img src="./assets-v5/about-silver-dark.svg#gh-dark-mode-only" alt="Adnan Rizvi — Backend, Scalability, and System Design" width="100%" />
 
 > Strong in DSA and System Design, focused on writing modular and efficient code using SOLID principles.
 
-<img src="./assets-v4/divider-silver.svg#gh-light-mode-only" alt="" width="100%" /><img src="./assets-v4/divider-silver-dark.svg#gh-dark-mode-only" alt="" width="100%" />
+<img src="./assets-v5/divider-silver.svg#gh-light-mode-only" alt="" width="100%" /><img src="./assets-v5/divider-silver-dark.svg#gh-dark-mode-only" alt="" width="100%" />
 
 ## Featured work
 
-<img src="./assets-v4/projects-silver.svg#gh-light-mode-only" alt="AI and RAG, Deep Learning, Agentic AI, and Systems" width="100%" /><img src="./assets-v4/projects-silver-dark.svg#gh-dark-mode-only" alt="AI and RAG, Deep Learning, Agentic AI, and Systems" width="100%" />
+<img src="./assets-v5/projects-silver.svg#gh-light-mode-only" alt="AI and RAG, Deep Learning, Agentic AI, and Systems" width="100%" /><img src="./assets-v5/projects-silver-dark.svg#gh-dark-mode-only" alt="AI and RAG, Deep Learning, Agentic AI, and Systems" width="100%" />
 
 <table>
   <tr>
@@ -37,7 +37,7 @@
       <sub>NETWORK ENGINE · MULTITHREADED</sub>
       <p>High-performance multithreaded network inspection engine for parallel packet processing.</p>
       <a href="https://github.com/adnan275/DPI">
-        <img src="./assets-v4/btn-view-project-square.svg" alt="View DPI Engine" />
+        <img src="./assets-v5/btn-view-project-square.svg" alt="View DPI Engine" />
       </a>
     </td>
     <td width="50%" valign="top">
@@ -45,7 +45,7 @@
       <sub>AI &amp; VECTOR DB · RAG PIPELINE</sub>
       <p>Custom in-memory vector database and Retrieval-Augmented Generation (RAG) pipeline.</p>
       <a href="https://github.com/adnan275/NeuraX">
-        <img src="./assets-v4/btn-view-project-square.svg" alt="View NeuraX" />
+        <img src="./assets-v5/btn-view-project-square.svg" alt="View NeuraX" />
       </a>
     </td>
   </tr>
@@ -55,7 +55,7 @@
       <sub>DEEP LEARNING · PYTORCH</sub>
       <p>Multimodal music emotion perception using audio spectroscopy and late-fusion CNNs.</p>
       <a href="https://github.com/adnan275/HarmoniX">
-        <img src="./assets-v4/btn-view-project-square.svg" alt="View HarmoniX" />
+        <img src="./assets-v5/btn-view-project-square.svg" alt="View HarmoniX" />
       </a>
     </td>
     <td width="50%" valign="top">
@@ -63,7 +63,7 @@
       <sub>AGENTIC AI · PYTHON</sub>
       <p>AI-powered job search and career matching platform with autonomous multi-hop LLM agents.</p>
       <a href="https://github.com/adnan275/Affinix">
-        <img src="./assets-v4/btn-view-project-square.svg" alt="View Affinix" />
+        <img src="./assets-v5/btn-view-project-square.svg" alt="View Affinix" />
       </a>
     </td>
   </tr>
@@ -71,11 +71,11 @@
 
 <p align="center">
   <a href="https://github.com/adnan275?tab=repositories">
-    <img src="./assets-v4/btn-explore-square.svg" alt="Explore all repositories on GitHub" />
+    <img src="./assets-v5/btn-explore-square.svg" alt="Explore all repositories on GitHub" />
   </a>
 </p>
 
-<img src="./assets-v4/divider-silver.svg#gh-light-mode-only" alt="" width="100%" /><img src="./assets-v4/divider-silver-dark.svg#gh-dark-mode-only" alt="" width="100%" />
+<img src="./assets-v5/divider-silver.svg#gh-light-mode-only" alt="" width="100%" /><img src="./assets-v5/divider-silver-dark.svg#gh-dark-mode-only" alt="" width="100%" />
 
 ## Tech stack
 
@@ -85,7 +85,7 @@
 
 <p align="center"><sub>LANGCHAIN · LANGGRAPH · GROQ LPU · HUGGINGFACE · RAG · AGENTIC AI · CHROMADB · NUMPY · PANDAS · XGBOOST · TABLEAU · VERILOG HDL · RISC-V · TCP/IP · WIRESHARK · SYSTEM DESIGN · SOLID · OOP</sub></p>
 
-<img src="./assets-v4/divider-silver.svg#gh-light-mode-only" alt="" width="100%" /><img src="./assets-v4/divider-silver-dark.svg#gh-dark-mode-only" alt="" width="100%" />
+<img src="./assets-v5/divider-silver.svg#gh-light-mode-only" alt="" width="100%" /><img src="./assets-v5/divider-silver-dark.svg#gh-dark-mode-only" alt="" width="100%" />
 
 ## Let’s collaborate
 
@@ -96,8 +96,8 @@
 ## GitHub activity
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=adnan275&theme=default&title_color=E0B46B&text_color=F5F3EE&bg_color=121316&border_color=332C22&icon_color=D4A359&chart_color=D4A359" alt="GitHub stats" width="42%" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=adnan275&theme=default&title_color=E0B46B&text_color=F5F3EE&bg_color=121316&border_color=332C22&icon_color=D4A359&chart_color=D4A359" alt="Top languages by commit" width="42%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=adnan275&theme=default&title_color=E5E7EB&text_color=F3F4F6&bg_color=121418&border_color=2D3139&icon_color=9CA3AF&chart_color=D1D5DB" alt="GitHub stats" width="42%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=adnan275&theme=default&title_color=E5E7EB&text_color=F3F4F6&bg_color=121418&border_color=2D3139&icon_color=9CA3AF&chart_color=D1D5DB" alt="Top languages by commit" width="42%" />
 </p>
 
 <div align="center">
@@ -106,15 +106,15 @@
 
 Open to building AI systems, scalable backends, and solving hard engineering problems together.
 
-<a href="mailto:adnan.rizvi2004@gmail.com"><img src="./assets-v4/btn-email-square.svg" alt="Email" /></a>
-<a href="https://linkedin.com/in/adnan-rizvi-o1"><img src="./assets-v4/btn-linkedin-square.svg" alt="LinkedIn" /></a>
-<a href="https://portfolio-two-vert-70.vercel.app/"><img src="./assets-v4/btn-portfolio-square.svg" alt="Portfolio" /></a>
-<a href="https://github.com/adnan275"><img src="./assets-v4/btn-github-square.svg" alt="GitHub" /></a>
+<a href="mailto:adnan.rizvi2004@gmail.com"><img src="./assets-v5/btn-email-square.svg" alt="Email" /></a>
+<a href="https://linkedin.com/in/adnan-rizvi-o1"><img src="./assets-v5/btn-linkedin-square.svg" alt="LinkedIn" /></a>
+<a href="https://portfolio-two-vert-70.vercel.app/"><img src="./assets-v5/btn-portfolio-square.svg" alt="Portfolio" /></a>
+<a href="https://github.com/adnan275"><img src="./assets-v5/btn-github-square.svg" alt="GitHub" /></a>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=adnan275&label=visitors&color=A67832&style=flat-square" alt="Profile visitors" />
+  <img src="https://komarev.com/ghpvc/?username=adnan275&label=visitors&color=374151&style=flat-square" alt="Profile visitors" />
 </p>
 
-<img src="./assets-v4/footer.svg#gh-light-mode-only" alt="Built for scale — Adnan Rizvi" width="100%" /><img src="./assets-v4/footer-dark.svg#gh-dark-mode-only" alt="Built for scale — Adnan Rizvi" width="100%" />
+<img src="./assets-v5/footer.svg#gh-light-mode-only" alt="Built for scale — Adnan Rizvi" width="100%" /><img src="./assets-v5/footer-dark.svg#gh-dark-mode-only" alt="Built for scale — Adnan Rizvi" width="100%" />
 
 </div>

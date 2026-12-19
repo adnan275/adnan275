@@ -1,28 +1,28 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 130" role="img" aria-labelledby="title">
   <title id="title">Adnan Rizvi — Built for scale</title>
   <defs>
-    <linearGradient id="footer-gold" x2="1">
-      <stop offset="0" stop-color="#111214"/>
-      <stop offset=".5" stop-color="#2E261A"/>
-      <stop offset="1" stop-color="#17181B"/>
+    <linearGradient id="footer-silver" x2="1">
+      <stop offset="0" stop-color="#FAFAFB"/>
+      <stop offset=".5" stop-color="#DFE2E8"/>
+      <stop offset="1" stop-color="#F1F2F5"/>
     </linearGradient>
   </defs>
 
   <path d="M0 37 C190 78 310 8 510 45 S900 83 1200 30 V130 H0 Z"
-        fill="url(#footer-gold)"/>
+        fill="url(#footer-silver)"/>
   <path d="M0 37 C190 78 310 8 510 45 S900 83 1200 30"
-        fill="none" stroke="#D4A359" stroke-width="2" opacity=".8"/>
+        fill="none" stroke="#6B7280" stroke-width="2" opacity=".75"/>
 
-  <text x="600" y="94" text-anchor="middle" fill="#F5F3EE"
+  <text x="600" y="94" text-anchor="middle" fill="#111317"
         font-family="Georgia, serif" font-size="26" font-style="italic">
     Built for scale · Adnan Rizvi
   </text>
 
-  <circle cx="160" cy="79" r="5" fill="#D4A359">
+  <circle cx="160" cy="79" r="5" fill="#4B5563">
     <animate attributeName="cy" values="79;71;79"
              dur="3s" repeatCount="indefinite"/>
   </circle>
-  <circle cx="1040" cy="78" r="4" fill="#D4A359">
+  <circle cx="1040" cy="78" r="4" fill="#4B5563">
     <animate attributeName="cy" values="78;88;78"
              dur="3.8s" repeatCount="indefinite"/>
   </circle>

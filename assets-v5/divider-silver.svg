@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 24" role="img" aria-label="">
-  <path d="M25 12H875" stroke="#2E3035" stroke-width="2" stroke-linecap="round"/>
-  <path d="M25 12H450" stroke="#6E5938" stroke-width="2" stroke-linecap="round" opacity=".8"/>
-  <circle cx="25" cy="12" r="5" fill="#E0B46B">
+  <path d="M25 12H875" stroke="#D1D5DB" stroke-width="2" stroke-linecap="round"/>
+  <path d="M25 12H450" stroke="#6B7280" stroke-width="2" stroke-linecap="round" opacity=".6"/>
+  <circle cx="25" cy="12" r="5" fill="#374151">
     <animate attributeName="cx" values="25;875;25" dur="10s" repeatCount="indefinite"/>
     <animate attributeName="opacity" values=".5;1;.5" dur="10s" repeatCount="indefinite"/>
   </circle>
