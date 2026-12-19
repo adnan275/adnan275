@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+  <title id="title">Adnan Rizvi</title>
+  <desc id="desc">AI/ML Engineer and Full-Stack Developer focused on backend scalability, RAG pipelines, and system design.</desc>
+  <defs>
+    <linearGradient id="paper" x2="1" y2="1">
+      <stop offset="0" stop-color="#FAF9F7"/>
+      <stop offset=".6" stop-color="#F3F0EB"/>
+      <stop offset="1" stop-color="#E7E2DA"/>
+    </linearGradient>
+    <linearGradient id="top-wave" x2="1">
+      <stop offset="0" stop-color="#F6F1E8"/>
+      <stop offset=".5" stop-color="#E3CEAA"/>
+      <stop offset="1" stop-color="#F2E7D5"/>
+    </linearGradient>
+    <linearGradient id="accent" x2="1">
+      <stop offset="0" stop-color="#A67832"/>
+      <stop offset="1" stop-color="#D4A359"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="300" rx="22" fill="url(#paper)"/>
+  <path d="M0 0H1200V35C945 19 789 54 588 39S202 18 0 43Z" fill="url(#top-wave)" opacity="1"/>
+  <path d="M0 276C260 255 429 302 621 277S980 259 1200 278V300H0Z" fill="#E1DDD6" opacity=".68"/>
+  <path d="M0 279C249 263 451 294 615 278S972 260 1200 280" fill="none" stroke="#CCC6BC" stroke-width="2" opacity=".8"/>
+
+  <text x="76" y="65" fill="#9E712D" font-family="Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="3.5">AI/ML ENGINEER · FULL-STACK · SYSTEMS</text>
+  <text x="76" y="118" fill="#524F4A" font-family="Arial, sans-serif" font-size="31" font-weight="600">Hey, I’m</text>
+  <text x="68" y="213" fill="#18181B" font-family="Georgia, serif" font-size="104" font-weight="700" letter-spacing="-4">Adnan.</text>
+  <path d="M75 225C177 213 322 239 436 223" fill="none" stroke="url(#accent)" stroke-width="5" stroke-linecap="round"/>
+  <text x="76" y="262" fill="#4C4944" font-family="Arial, sans-serif" font-size="19">Engineering intelligent systems that scale.</text>
+
+  <path d="M823 89V224" fill="none" stroke="#CCC6BC" stroke-width="2"/>
+  <path d="M823 89V135" fill="none" stroke="#B38239" stroke-width="3" stroke-linecap="round"/>
+  <g fill="#2C2A27" font-family="Arial, sans-serif" font-size="17" font-weight="700" letter-spacing="2">
+    <text x="861" y="118">AI &amp; AGENTIC SYSTEMS</text>
+    <text x="861" y="164">FULL-STACK &amp; BACKEND</text>
+    <text x="861" y="210">SYSTEMS &amp; NETWORKS</text>
+  </g>
+  <g stroke="#D1CBC2" stroke-width="2" stroke-linecap="round">
+    <path d="M862 128H1115"/>
+    <path d="M862 174H1115"/>
+    <path d="M862 220H1115"/>
+  </g>
+</svg>

@@ -3,12 +3,12 @@
   <desc id="desc">AI/ML Engineer and Full-Stack Developer specializing in backend scalability, RAG pipelines, and system design.</desc>
   <defs>
     <linearGradient id="aboutPaper" x2="1" y2="1">
-      <stop offset="0" stop-color="#111115"/>
-      <stop offset="1" stop-color="#1B1B22"/>
+      <stop offset="0" stop-color="#121316"/>
+      <stop offset="1" stop-color="#1D1C19"/>
     </linearGradient>
     <linearGradient id="silverPanel" x2="1" y2="1">
-      <stop offset="0" stop-color="#18181E"/>
-      <stop offset="1" stop-color="#241B1F"/>
+      <stop offset="0" stop-color="#191A1D"/>
+      <stop offset="1" stop-color="#25221B"/>
     </linearGradient>
     <filter id="softShadow" x="-10%" y="-20%" width="120%" height="140%">
       <feDropShadow dx="0" dy="5" stdDeviation="7" flood-color="#050507" flood-opacity=".3"/>
@@ -16,27 +16,27 @@
   </defs>
 
   <rect width="1100" height="245" rx="18" fill="url(#aboutPaper)" filter="url(#softShadow)"/>
-  <rect width="8" height="245" rx="4" fill="#C81E32"/>
+  <rect width="8" height="245" rx="4" fill="#D4A359"/>
 
-  <text x="42" y="42" fill="#FF4D5A" font-family="Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="3">BACKEND · SCALABILITY · SYSTEM DESIGN</text>
-  <text x="40" y="103" fill="#F5F5F7" font-family="Georgia, serif" font-size="40" font-weight="700">Designing systems built</text>
-  <text x="40" y="150" fill="#F5F5F7" font-family="Georgia, serif" font-size="40" font-weight="700">for scale &amp; intelligence.</text>
+  <text x="42" y="42" fill="#E0B46B" font-family="Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="3">BACKEND · SCALABILITY · SYSTEM DESIGN</text>
+  <text x="40" y="103" fill="#F5F3EE" font-family="Georgia, serif" font-size="40" font-weight="700">Designing systems built</text>
+  <text x="40" y="150" fill="#F5F3EE" font-family="Georgia, serif" font-size="40" font-weight="700">for scale &amp; intelligence.</text>
 
-  <rect x="42" y="174" width="0" height="4" rx="2" fill="#E63946">
+  <rect x="42" y="174" width="0" height="4" rx="2" fill="#D4A359">
     <animate attributeName="width" values="0;455;455"
       keyTimes="0;.45;1" dur="6s" repeatCount="indefinite"/>
   </rect>
 
-  <text x="42" y="215" fill="#C4C4CC" font-family="Arial, sans-serif" font-size="17">DSA · SOLID principles · predictive ML &amp; data analytics</text>
+  <text x="42" y="215" fill="#C4C0B8" font-family="Arial, sans-serif" font-size="17">DSA · SOLID principles · predictive ML &amp; data analytics</text>
 
   <rect x="690" y="24" width="375" height="197" rx="16" fill="url(#silverPanel)" filter="url(#softShadow)"/>
-  <text x="720" y="58" fill="#FF4D5A" font-family="Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="3">CORE FOCUS</text>
-  <g fill="#F5F5F7" font-family="Arial, sans-serif" font-size="20">
+  <text x="720" y="58" fill="#E0B46B" font-family="Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="3">CORE FOCUS</text>
+  <g fill="#F5F3EE" font-family="Arial, sans-serif" font-size="20">
     <text x="720" y="101">LangChain, LangGraph &amp; RAG</text>
     <text x="720" y="144">MERN &amp; Prisma backends</text>
     <text x="720" y="187">Multithreaded engines</text>
   </g>
-  <g fill="#E63946">
+  <g fill="#D4A359">
     <circle cx="1031" cy="94" r="5"/>
     <circle cx="1031" cy="137" r="5"/>
     <circle cx="1031" cy="180" r="5"/>
